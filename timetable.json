@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 15,
-  "updatedAt": "2026-11-08T10:59:36.253Z",
-  "updatedBy": "buu",
+  "revision": 16,
+  "updatedAt": "2026-12-06T14:42:51.564Z",
+  "updatedBy": "admin",
   "students": [
     {
       "id": "student1",
@@ -64,7 +64,9 @@
       "color": "",
       "repeat": "weekly",
       "until": "",
-      "exceptions": []
+      "exceptions": [
+        "2026-12-20"
+      ]
     },
     {
       "id": "ev_6360721c-d5df-4e40-8768-b7d7deb18338",
@@ -234,6 +236,21 @@
       "notes": "",
       "color": "#ebffe5",
       "repeat": "weekly",
+      "until": "",
+      "exceptions": [],
+      "marks": {}
+    },
+    {
+      "id": "ev_bb05d3dd-7b9e-42eb-a950-4be857d23d72",
+      "studentId": "student1",
+      "title": "GS IELT",
+      "date": "2026-12-19",
+      "start": "16:00",
+      "end": "18:00",
+      "location": "Nhà",
+      "notes": "",
+      "color": "",
+      "repeat": "none",
       "until": "",
       "exceptions": [],
       "marks": {}
