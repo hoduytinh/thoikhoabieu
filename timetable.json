@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 16,
-  "updatedAt": "2026-12-06T14:42:51.564Z",
-  "updatedBy": "admin",
+  "revision": 17,
+  "updatedAt": "2026-12-13T07:19:10.706Z",
+  "updatedBy": "buu",
   "students": [
     {
       "id": "student1",
@@ -65,7 +65,8 @@
       "repeat": "weekly",
       "until": "",
       "exceptions": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-27"
       ]
     },
     {
@@ -247,6 +248,38 @@
       "date": "2026-12-19",
       "start": "16:00",
       "end": "18:00",
+      "location": "Nhà",
+      "notes": "",
+      "color": "",
+      "repeat": "none",
+      "until": "",
+      "exceptions": [],
+      "marks": {}
+    },
+    {
+      "id": "ev_e76108a3-7ce1-4da5-afbe-d3865368379c",
+      "studentId": "student1",
+      "title": "GS IELT",
+      "date": "2026-12-20",
+      "start": "13:00",
+      "end": "15:00",
+      "location": "Nhà",
+      "notes": "",
+      "color": "",
+      "repeat": "weekly",
+      "until": "",
+      "exceptions": [],
+      "marks": {
+        "2026-12-27": "absent"
+      }
+    },
+    {
+      "id": "ev_0f2d8793-fd0a-44f0-a22f-04eb0fc41d9b",
+      "studentId": "student1",
+      "title": "Toán",
+      "date": "2026-12-13",
+      "start": "15:30",
+      "end": "17:30",
       "location": "Nhà",
       "notes": "",
       "color": "",
