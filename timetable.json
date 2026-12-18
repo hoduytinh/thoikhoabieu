@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 18,
-  "updatedAt": "2026-12-18T07:25:41.871Z",
+  "revision": 19,
+  "updatedAt": "2026-12-18T07:50:44.689Z",
   "updatedBy": "admin",
   "students": [
     {
@@ -311,8 +311,8 @@
       "studentId": "student1",
       "title": "GS Hóa",
       "date": "2026-12-19",
-      "start": "18:00",
-      "end": "20:00",
+      "start": "17:30",
+      "end": "19:30",
       "location": "Nhà",
       "notes": "",
       "color": "",
