@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 17,
-  "updatedAt": "2026-12-13T07:19:10.706Z",
-  "updatedBy": "buu",
+  "revision": 18,
+  "updatedAt": "2026-12-18T07:25:41.871Z",
+  "updatedBy": "admin",
   "students": [
     {
       "id": "student1",
@@ -28,7 +28,9 @@
       "color": "",
       "repeat": "weekly",
       "until": "",
-      "exceptions": [],
+      "exceptions": [
+        "2026-12-19"
+      ],
       "marks": {
         "2026-10-24": "absent"
       }
@@ -46,7 +48,8 @@
       "repeat": "weekly",
       "until": "",
       "exceptions": [
-        "2026-11-07"
+        "2026-11-07",
+        "2026-12-19"
       ],
       "marks": {
         "2026-10-24": "absent"
@@ -246,8 +249,8 @@
       "studentId": "student1",
       "title": "GS IELT",
       "date": "2026-12-19",
-      "start": "16:00",
-      "end": "18:00",
+      "start": "14:30",
+      "end": "16:30",
       "location": "Nhà",
       "notes": "",
       "color": "",
@@ -280,6 +283,36 @@
       "date": "2026-12-13",
       "start": "15:30",
       "end": "17:30",
+      "location": "Nhà",
+      "notes": "",
+      "color": "",
+      "repeat": "none",
+      "until": "",
+      "exceptions": [],
+      "marks": {}
+    },
+    {
+      "id": "ev_27c1e1ab-d601-41f6-a411-b6c365fa4b7b",
+      "studentId": "student1",
+      "title": "GS Toán",
+      "date": "2026-12-20",
+      "start": "18:30",
+      "end": "20:30",
+      "location": "Nhà",
+      "notes": "",
+      "color": "",
+      "repeat": "none",
+      "until": "",
+      "exceptions": [],
+      "marks": {}
+    },
+    {
+      "id": "ev_b4c01522-6b86-4ada-ac72-8d808ad4a31b",
+      "studentId": "student1",
+      "title": "GS Hóa",
+      "date": "2026-12-19",
+      "start": "18:00",
+      "end": "20:00",
       "location": "Nhà",
       "notes": "",
       "color": "",
