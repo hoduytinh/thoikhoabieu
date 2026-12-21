@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 20,
-  "updatedAt": "2026-12-19T07:41:54.824Z",
-  "updatedBy": "buu",
+  "revision": 21,
+  "updatedAt": "2026-12-21T07:03:01.579Z",
+  "updatedBy": "admin",
   "students": [
     {
       "id": "student1",
@@ -281,7 +281,7 @@
     {
       "id": "ev_0f2d8793-fd0a-44f0-a22f-04eb0fc41d9b",
       "studentId": "student1",
-      "title": "Toán",
+      "title": "GS Toán",
       "date": "2026-12-13",
       "start": "15:30",
       "end": "17:30",
