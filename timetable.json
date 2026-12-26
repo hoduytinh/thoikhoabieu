@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 22,
-  "updatedAt": "2026-12-26T02:32:27.657Z",
-  "updatedBy": "admin",
+  "revision": 23,
+  "updatedAt": "2026-12-26T14:05:50.444Z",
+  "updatedBy": "buu",
   "students": [
     {
       "id": "student1",
@@ -32,7 +32,8 @@
         "2026-12-19"
       ],
       "marks": {
-        "2026-10-24": "absent"
+        "2026-10-24": "absent",
+        "2026-12-26": "absent"
       }
     },
     {
@@ -86,7 +87,9 @@
       "repeat": "weekly",
       "until": "",
       "exceptions": [],
-      "marks": {}
+      "marks": {
+        "2026-12-25": "absent"
+      }
     },
     {
       "id": "ev_663a0898-ad8e-429a-b2a1-b9cad88affc6",
@@ -329,8 +332,23 @@
       "studentId": "student1",
       "title": "GS Toán",
       "date": "2026-12-27",
-      "start": "18:30",
-      "end": "20:30",
+      "start": "13:00",
+      "end": "15:00",
+      "location": "Nhà",
+      "notes": "",
+      "color": "",
+      "repeat": "none",
+      "until": "",
+      "exceptions": [],
+      "marks": {}
+    },
+    {
+      "id": "ev_f7418e3c-7511-4360-8f0f-67f7e68d198e",
+      "studentId": "student1",
+      "title": "Tiếng Trung",
+      "date": "2026-12-27",
+      "start": "19:50",
+      "end": "21:30",
       "location": "Nhà",
       "notes": "",
       "color": "",
